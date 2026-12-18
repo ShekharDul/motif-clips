@@ -1,0 +1,1 @@
+{"name":"clipo-foundation","private":true,"scripts":{"eval:smoke":"promptfoo eval -c promptfooconfig.yaml"},"devDependencies":{"promptfoo":"0.126.0"}}

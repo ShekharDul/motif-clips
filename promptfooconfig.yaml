@@ -1,0 +1,11 @@
+description: Foundation smoke test
+prompts:
+  - "{{transcript}}"
+providers:
+  - id: echo
+tests:
+  - vars:
+      transcript: "1: Welcome to the show."
+    assert:
+      - type: equals
+        value: "1: Welcome to the show."
