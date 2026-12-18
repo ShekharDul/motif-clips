@@ -52,3 +52,6 @@ artifacts/
 *.sqlite3
 *.db
 *.log
+
+# Local editorial prompts
+/private-prompts/
