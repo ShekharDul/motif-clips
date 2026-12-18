@@ -1,4 +1,4 @@
-# Clipo 2.0 foundation
+# Motif
 
 Install Python 3.10+, Node 24, FFmpeg and ffprobe. Run
 `python -m pip install -r requirements.txt` and `npm install` from this folder.
